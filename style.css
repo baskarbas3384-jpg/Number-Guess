@@ -1,0 +1,118 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+h1{
+    color:#333;
+    margin-bottom:15px;
+}
+
+.game-info{
+    margin:20px 0;
+    font-size:18px;
+    line-height:2;
+}
+
+.box-container{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:15px;
+    margin:25px 0;
+}
+
+.box{
+    width:80px;
+    height:80px;
+    background:#f2f2f2;
+    border:2px solid #333;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    transition:0.3s;
+    margin:auto;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    background:#e6f7ff;
+    cursor:pointer;
+}
+
+/* Correct Guess */
+.correct{
+    background:#2ecc71 !important;
+    color:#fff;
+    border-color:#27ae60;
+}
+
+/* Wrong Answer (Random Number) */
+.wrong{
+    background:#e74c3c !important;
+    color:#fff;
+    border-color:#c0392b;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:#007bff;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#result{
+    margin-top:20px;
+    color:#222;
+    min-height:35px;
+}
+
+/* Mobile Responsive */
+@media(max-width:600px){
+
+    .box-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .box{
+        width:70px;
+        height:70px;
+        font-size:22px;
+    }
+
+    button{
+        width:100%;
+    }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎯 Number Guessing Game</h1>
+
+        <p>Guess a number between <strong>1 and 10</strong></p>
+
+        <!-- Game Info -->
+        <div class="game-info">
+            <p><strong>Your Guess:</strong> <span id="guess">-</span></p>
+            <p><strong>Random Number:</strong> <span id="random">?</span></p>
+            <p><strong>Score:</strong> <span id="score">0</span></p>
+        </div>
+
+        <!-- Number Boxes -->
+        <div class="box-container">
+            <div class="box" id="box1">1</div>
+            <div class="box" id="box2">2</div>
+            <div class="box" id="box3">3</div>
+            <div class="box" id="box4">4</div>
+            <div class="box" id="box5">5</div>
+            <div class="box" id="box6">6</div>
+            <div class="box" id="box7">7</div>
+            <div class="box" id="box8">8</div>
+            <div class="box" id="box9">9</div>
+            <div class="box" id="box10">10</div>
+        </div>
+
+        <!-- Buttons -->
+        <button id="playBtn">Play Game</button>
+        <button id="resetBtn">Play Again</button>
+
+        <!-- Result -->
+        <h2 id="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
